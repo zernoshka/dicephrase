@@ -13,8 +13,6 @@ Generate strong, memorable passphrases securely and entirely offline.
 
 **Nothing is saved to disk, logged, or transmitted. The wordlist is included in the binary.**
 
-<img width="1480" height="1202" alt="XKCD 936 comic about password strength explains that passphrases are more secure because of their length and easier to remember" src="https://github.com/user-attachments/assets/d107adc1-43d9-40c2-92bc-d847c707a9ee" />
-
 ## Installation
 
 Requires [Rust](https://rustup.rs).
@@ -57,6 +55,8 @@ Run `dicephrase --help` for all available options.
 Never reuse passphrases across accounts.
 
 ## EFF Recommendations
+
+<img width="1480" height="1202" alt="XKCD 936 comic about password strength explains that passphrases are more secure because of their length and easier to remember" src="https://github.com/user-attachments/assets/d107adc1-43d9-40c2-92bc-d847c707a9ee" />
 
 [EFF Security Recommendations](https://www.eff.org/files/2025/08/19/diceware.pdf)
 
